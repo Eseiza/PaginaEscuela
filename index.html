@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Escuela Tecnica</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="encabezado">
+      <div class="contenedorFragmentoEncabezado">
+        <div class="logo">logo</div>
+      </div>
+      <div class="contenedorFragmentoTitulo">
+        <h1 class="titulo">E.E.S.T N°1 "Ing. Jose R. Cantón"</h1>
+      </div>
+      <div class="contenedorFragmentoEncabezado">
+        <span class="material-symbols-outlined botonMenu"> menu </span>
+      </div>
+    </header>
+
+    <!-- Main Section with Carousel -->
+    <main class="seccionPrincipal">
+      <div class="contenedorCarrusel">
+        <div class="carrusel">
+          <!-- Slide 1 -->
+          <div class="diapositivaCarrusel activa">
+            <div class="marcadorDiapositiva diapositiva-1">
+              <div>
+                <h3>Imagen 1</h3>
+                <p>Aquí irá la primera foto</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="diapositivaCarrusel">
+            <div class="marcadorDiapositiva diapositiva-2">
+              <div>
+                <h3>Imagen 2</h3>
+                <p>Aquí irá la segunda foto</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="diapositivaCarrusel">
+            <div class="marcadorDiapositiva diapositiva-3">
+              <div>
+                <h3>Imagen 3</h3>
+                <p>Aquí irá la tercera foto</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 4 -->
+          <div class="diapositivaCarrusel">
+            <div class="marcadorDiapositiva diapositiva-4">
+              <div>
+                <h3>Imagen 4</h3>
+                <p>Aquí irá la cuarta foto</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Presentation Section -->
+    <section class="seccionPresentacion">
+      <div class="contenedorPresentacion">
+        <h2 class="tituloPresentacion">Bienvenidos a Nuestra Escuela</h2>
+        <p class="textoPresentacion">
+          Somos una institución educativa comprometida con la excelencia
+          académica y la formación integral de nuestros estudiantes. Ofrecemos
+          programas especializados en diversas áreas técnicas y profesionales,
+          con un enfoque práctico y orientado al mundo laboral.
+        </p>
+        <p class="textoPresentacion">
+          Nuestros docentes altamente capacitados y nuestras instalaciones nos
+          permiten brindar una educación de calidad, preparando a los
+          profesionales del futuro con las herramientas necesarias para destacar
+          en sus respectivos campos.
+        </p>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="seccionServicios">
+      <div class="contenedorServicios">
+        <button
+          class="tarjetaServicio cicloBasico"
+          onclick="navegarASeccion('ciclo basico')"
+        >
+          <span class="material-symbols-outlined"> auto_stories </span>
+          <span>CICLO BÁSICO</span>
+        </button>
+        <button
+          class="tarjetaServicio programacion"
+          onclick="navegarASeccion('programacion')"
+        >
+          <span class="material-symbols-outlined">code</span>
+          <span>PROGRAMACIÓN</span>
+        </button>
+        <button
+          class="tarjetaServicio electromecanica"
+          onclick="navegarASeccion('electromecanica')"
+        >
+          <span class="material-symbols-outlined"> settings </span>
+          <span>ELECTROMECANICA</span>
+        </button>
+        <button
+          class="tarjetaServicio quimica"
+          onclick="navegarASeccion('quimica')"
+        >
+          <span class="material-symbols-outlined"> experiment </span>
+          <span>QUÍMICA</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="seccionNoticias">
+      <h2 class="tituloNoticias">Noticias y Novedades</h2>
+
+      <div class="barraDestacadosNoticias">
+        <div class="contenedorDesplazamiento" id="contenedorDesplazamiento">
+          <div id="contenidoNoticias"></div>
+        </div>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
